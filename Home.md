@@ -4,16 +4,7 @@
 
 <!-- end list -->
 
-  - [표준프레임워크 실행환경 3.9](/egovframework/rtea3.9)
-  - [표준프레임워크 실행환경 3.8](/egovframework/rtea3.8)
-  - [표준프레임워크 실행환경 3.7](/egovframework/rtea3.7)
-  - [표준프레임워크 실행환경 3.6](/egovframework/rtea3.6)
-  - [표준프레임워크 실행환경 3.5](/egovframework/rtea3.5)
-  - [표준프레임워크 실행환경 3.0 & 3.1](/egovframework/rtea3.0)
-  - [표준프레임워크 실행환경 2.6 & 2.7](/egovframework/rtea2.6)
-  - [표준프레임워크 실행환경 2.5](/egovframework/rtea2.5)
-  - [표준프레임워크 실행환경 2.0](/egovframework/rtea2)
-  - [표준프레임워크 실행환경 1.0](/egovframework/rtea)
+  - [표준프레임워크 실행환경 3.9](rtea3.9)
 
 <!-- end list -->
 
