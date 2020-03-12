@@ -1,6 +1,6 @@
 Runtime Environment
 ===================
-  * [[egovframework:rte3.6:ptl:bootstrap|실행환경 UI - bootstrap]]
+  * [실행환경 UI - bootstrap](egovframework:rte3.6:ptl:bootstrap)
 
   * [[egovframework:rtea3.9|표준프레임워크 실행환경 3.9]]
   * [[egovframework:rtea3.8|표준프레임워크 실행환경 3.8]]
